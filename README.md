@@ -1,6 +1,4 @@
 # README
 
 This is a readme file
-This repo contains a webpage
-and a cpp file
-and two python files
+This repo contains a webpage, a cpp file and two python files.
